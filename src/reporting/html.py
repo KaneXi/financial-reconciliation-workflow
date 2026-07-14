@@ -73,7 +73,7 @@ def write_transaction_pattern_report(path: Path, data: dict[str, Any]) -> None:
         + _table(data["review_queue"], ["record_id", "pattern_label", "pattern_reason", "review_status"], "No records require manual review.")
         + "<h2>Methodology</h2><p>Normalization, duplicate detection, paired-flow checks, configured markers, and recurrence counts are applied in a fixed order.</p>"
         + "<h2>Limitations</h2><p>Fictional thresholds and compact scenarios are designed for demonstration, not production inference.</p>"
-        + "<h2>Disclaimer</h2><p>Automated labels are candidates. A qualified reviewer must evaluate any real-world use independently.</p>"
+        + "<h2>Disclaimer</h2><p>The project does not provide tax, legal, accounting, regulatory, financial, or compliance advice.</p>"
     )
     path.write_text(_document(data["report_name"], data["workflow_name"], data["notice"], content), encoding="utf-8")
 
@@ -96,7 +96,6 @@ def write_bank_tax_evidence_report(path: Path, data: dict[str, Any]) -> None:
         + _table(data["supplemental_results"], ["record_id", "baseline_evidence_status", "supplemental_evidence_status", "review_label", "review_status", "appendix_note"], "No supplemental review records were generated.")
         + "<h2>Methodology</h2><p>Baseline matching and period comparison run first. Supplemental assembly reads baseline outputs and separate synthetic review inputs without overwriting baseline results.</p>"
         + "<h2>Limitations</h2><p>Fictional scenarios do not represent a production population, professional standard, or decision framework.</p>"
-        + "<h2>Disclaimer</h2><p>Conflicts are routed to manual review. Automated states are descriptive review aids only.</p>"
+        + "<h2>Disclaimer</h2><p>The project does not provide tax, legal, accounting, regulatory, financial, or compliance advice.</p>"
     )
     path.write_text(_document(data["report_name"], data["workflow_name"], data["notice"], content), encoding="utf-8")
-

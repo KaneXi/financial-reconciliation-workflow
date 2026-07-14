@@ -19,6 +19,10 @@ class PublicationReadinessTests(unittest.TestCase):
         self.assertTrue(all(command in readme for command in commands))
         self.assertIn('python -m pip install -e ".[dev]"', readme)
         self.assertIn("npm ci", readme)
+        self.assertIn(
+            "The project does not provide tax, legal, accounting, regulatory, financial, or compliance advice.",
+            readme,
+        )
 
     def test_node_runtime_and_lockfile_are_declared(self) -> None:
         package = (PROJECT_ROOT / "package.json").read_text(encoding="utf-8")

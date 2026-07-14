@@ -130,7 +130,7 @@ Every demonstration threshold is defined in `config/demo_rules.json`. These valu
 
 ## Disclaimer
 
-This project is for software-engineering and portfolio demonstration purposes only. It does not provide financial, accounting, tax, legal, compliance, or regulatory advice. See `DISCLAIMER.md`, `docs/privacy_design.md`, and `docs/limitations.md` before adapting any part of the project.
+This project is for software-engineering and portfolio demonstration purposes only. The project does not provide tax, legal, accounting, regulatory, financial, or compliance advice. See `DISCLAIMER.md`, `docs/privacy_design.md`, and `docs/limitations.md` before adapting any part of the project.
 
 ## Documentation
 

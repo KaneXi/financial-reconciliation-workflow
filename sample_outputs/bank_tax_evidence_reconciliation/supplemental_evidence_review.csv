@@ -5,7 +5,7 @@ SYN-TXN-003,supporting_evidence_found,manual_review_required,internal_transfer_c
 SYN-TXN-004,partial_evidence,manual_review_required,pattern_match_candidate,manual_review_required,Conflicting evidence is routed to manual review.
 SYN-TXN-005,supporting_evidence_found,insufficient_evidence,unclassified,manual_review_required,Synthetic review input is shown in the supplemental appendix only.
 SYN-TXN-006,supporting_evidence_found,supporting_evidence_found,operating_receipt_candidate,review_completed,Synthetic review input is shown in the supplemental appendix only.
-SYN-TXN-007,conflicting_evidence,manual_review_required,loan_or_repayment_candidate,review_completed,Conflicting evidence is routed to manual review.
+SYN-TXN-007,conflicting_evidence,manual_review_required,loan_or_repayment_candidate,manual_review_required,Conflicting evidence is routed to manual review.
 SYN-TXN-008,supporting_evidence_found,manual_review_required,internal_transfer_candidate,manual_review_required,Synthetic review input is shown in the supplemental appendix only.
 SYN-TXN-009,supporting_evidence_found,manual_review_required,pattern_match_candidate,manual_review_required,Conflicting evidence is routed to manual review.
 SYN-TXN-010,supporting_evidence_found,insufficient_evidence,unclassified,manual_review_required,Synthetic review input is shown in the supplemental appendix only.

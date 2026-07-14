@@ -29,6 +29,12 @@ def assemble_supplemental_review(
         review_label = review["review_label"]
         if review_status not in REVIEW_STATES:
             review_status = "manual_review_required"
+        if (
+            baseline_status == "conflicting_evidence"
+            or review_evidence_status == "conflicting_evidence"
+            or supplemental_status == "manual_review_required"
+        ):
+            review_status = "manual_review_required"
         if review_label not in PATTERN_LABELS:
             review_label = "unclassified"
         results.append(
@@ -42,4 +48,3 @@ def assemble_supplemental_review(
             }
         )
     return results
-

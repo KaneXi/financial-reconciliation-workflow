@@ -31,6 +31,11 @@ class WorkflowTests(unittest.TestCase):
             self.assertIn("duplicate_candidate", labels)
             self.assertIn("internal_transfer_candidate", labels)
             self.assertTrue((output_dir / "transaction_pattern_report.html").exists())
+            html = (output_dir / "transaction_pattern_report.html").read_text(encoding="utf-8")
+            self.assertIn(
+                "The project does not provide tax, legal, accounting, regulatory, financial, or compliance advice.",
+                html,
+            )
 
     def test_baseline_conflict_routes_to_manual_review(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
@@ -57,6 +62,16 @@ class WorkflowTests(unittest.TestCase):
             self.assertEqual(baseline, before)
             self.assertTrue(supplemental)
             self.assertTrue(all("appendix_note" in row for row in supplemental))
+            self.assertTrue(
+                all(
+                    row["review_status"] == "manual_review_required"
+                    for row in supplemental
+                    if row["baseline_evidence_status"] == "conflicting_evidence"
+                    or row["supplemental_evidence_status"] == "manual_review_required"
+                )
+            )
+            corrected_demo = next(row for row in supplemental if row["record_id"] == "SYN-TXN-007")
+            self.assertEqual(corrected_demo["review_status"], "manual_review_required")
 
     def test_bank_tax_report_has_approved_sections(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
@@ -79,8 +94,11 @@ class WorkflowTests(unittest.TestCase):
                 "Disclaimer",
             ]
             self.assertTrue(all(section in html for section in required))
+            self.assertIn(
+                "The project does not provide tax, legal, accounting, regulatory, financial, or compliance advice.",
+                html,
+            )
 
 
 if __name__ == "__main__":
     unittest.main()
-

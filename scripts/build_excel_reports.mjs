@@ -206,7 +206,7 @@ const buildTransactionReport = (data) => {
   writeNarrative(methodology, 4, [
     ["Methodology", "The workflow normalizes synthetic records, identifies configured duplicate and paired-flow candidates, applies fictional markers, and routes ambiguity to manual review."],
     ["Limitations", "The compact synthetic scenarios do not represent a production population or a professional decision framework."],
-    ["Disclaimer", "Automated labels are candidates only. A qualified reviewer must evaluate any real-world use independently."],
+    ["Disclaimer", "The project does not provide tax, legal, accounting, regulatory, financial, or compliance advice."],
   ]);
 
   writeMetricHeaders(summary, ["Transaction Count", "Candidate Categories", "Manual Review Count", "Period Count"]);
@@ -242,7 +242,7 @@ const buildBankTaxReport = (data) => {
   const limitations = addBaseSheet(workbook, "Limitations", "Limitations", "The report is a portfolio demonstration.");
   writeNarrative(limitations, 4, [["Synthetic Scope", "Fictional data and compact scenarios cannot establish production behavior."], ["Human Review", "Neutral states require interpretation by a qualified reviewer in any real-world setting."]]);
   const disclaimer = addBaseSheet(workbook, "Disclaimer", "Disclaimer", "Automated outputs are descriptive review aids only.");
-  writeNarrative(disclaimer, 4, [["Use Boundary", "The project does not provide accounting, regulatory, financial, or compliance advice."], ["Supplemental Boundary", "The supplemental appendix does not replace or revise baseline reconciliation findings."]]);
+  writeNarrative(disclaimer, 4, [["Use Boundary", "The project does not provide tax, legal, accounting, regulatory, financial, or compliance advice."], ["Supplemental Boundary", "The supplemental appendix does not replace or revise baseline reconciliation findings."]]);
   writeNarrative(baseline, 4, [["Baseline Role", "Baseline Reconciliation is the primary public workflow stage for evidence matching and discrepancy detection."], ["Result Boundary", "Every output remains a neutral evidence state or review status."]]);
 
   writeMetricHeaders(summary, ["Transaction Count", "Supporting Evidence Count", "Manual Review Count", "Supplemental Rows"]);
