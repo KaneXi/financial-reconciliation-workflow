@@ -1,0 +1,31 @@
+{
+  "confidential_source_dependency": false,
+  "datasets": {
+    "bank_transactions": {
+      "filename": "bank_transactions.csv",
+      "row_count": 30
+    },
+    "evidence_records": {
+      "filename": "evidence_records.csv",
+      "row_count": 16
+    },
+    "period_reconciliation_reference": {
+      "filename": "period_reconciliation_reference.csv",
+      "row_count": 6
+    },
+    "reviewed_transactions": {
+      "filename": "reviewed_transactions.csv",
+      "row_count": 10
+    }
+  },
+  "generator": "independent_deterministic_scenarios",
+  "seed": 20260714,
+  "transaction_period_counts": {
+    "2032-01": 6,
+    "2032-02": 7,
+    "2032-03": 4,
+    "2032-04": 5,
+    "2032-05": 5,
+    "2032-06": 3
+  }
+}

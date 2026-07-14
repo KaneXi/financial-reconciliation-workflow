@@ -1,0 +1,11 @@
+record_id,pattern_label,pattern_reason,review_status,period,direction,transaction_amount,counterparty_id
+SYN-TXN-004,duplicate_candidate,Configured identity fields repeat across synthetic records.,manual_review_required,2032-01,inflow,1348.00,SYN-PARTY-04
+SYN-TXN-005,loan_or_repayment_candidate,A fictional configured description marker is present.,manual_review_required,2032-01,inflow,1485.25,SYN-PARTY-05
+SYN-TXN-008,duplicate_candidate,Configured identity fields repeat across synthetic records.,manual_review_required,2032-02,inflow,1896.00,SYN-PARTY-01
+SYN-TXN-010,internal_transfer_candidate,"Opposite directions, equal amounts, and synthetic account pairing align.",manual_review_required,2032-02,outflow,2450.00,SYN-ACCT-02
+SYN-TXN-011,internal_transfer_candidate,"Opposite directions, equal amounts, and synthetic account pairing align.",manual_review_required,2032-02,inflow,2450.00,SYN-ACCT-01
+SYN-TXN-012,loan_or_repayment_candidate,A fictional configured description marker is present.,manual_review_required,2032-03,outflow,2444.00,SYN-PARTY-05
+SYN-TXN-019,loan_or_repayment_candidate,A fictional configured description marker is present.,manual_review_required,2032-04,inflow,1503.75,SYN-PARTY-05
+SYN-TXN-026,loan_or_repayment_candidate,A fictional configured description marker is present.,manual_review_required,2032-06,inflow,2462.50,SYN-PARTY-05
+SYN-TXN-029,duplicate_candidate,Configured identity fields repeat across synthetic records.,manual_review_required,2032-01,inflow,1348.00,SYN-PARTY-04
+SYN-TXN-030,duplicate_candidate,Configured identity fields repeat across synthetic records.,manual_review_required,2032-02,inflow,1896.00,SYN-PARTY-01

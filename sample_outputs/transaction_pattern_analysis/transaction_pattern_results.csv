@@ -1,0 +1,31 @@
+record_id,pattern_label,pattern_reason,review_status,period,direction,transaction_amount,counterparty_id
+SYN-TXN-001,operating_receipt_candidate,A recurring synthetic inflow pattern meets the demonstration count.,not_reviewed,2032-01,inflow,937.25,SYN-PARTY-01
+SYN-TXN-002,operating_receipt_candidate,A recurring synthetic inflow pattern meets the demonstration count.,not_reviewed,2032-01,inflow,1074.50,SYN-PARTY-02
+SYN-TXN-003,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-01,outflow,1211.75,SYN-PARTY-03
+SYN-TXN-004,duplicate_candidate,Configured identity fields repeat across synthetic records.,manual_review_required,2032-01,inflow,1348.00,SYN-PARTY-04
+SYN-TXN-005,loan_or_repayment_candidate,A fictional configured description marker is present.,manual_review_required,2032-01,inflow,1485.25,SYN-PARTY-05
+SYN-TXN-006,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-02,outflow,1622.50,SYN-PARTY-06
+SYN-TXN-007,operating_receipt_candidate,A recurring synthetic inflow pattern meets the demonstration count.,not_reviewed,2032-02,inflow,1759.75,SYN-PARTY-07
+SYN-TXN-008,duplicate_candidate,Configured identity fields repeat across synthetic records.,manual_review_required,2032-02,inflow,1896.00,SYN-PARTY-01
+SYN-TXN-009,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-02,outflow,2033.25,SYN-PARTY-02
+SYN-TXN-010,internal_transfer_candidate,"Opposite directions, equal amounts, and synthetic account pairing align.",manual_review_required,2032-02,outflow,2450.00,SYN-ACCT-02
+SYN-TXN-011,internal_transfer_candidate,"Opposite directions, equal amounts, and synthetic account pairing align.",manual_review_required,2032-02,inflow,2450.00,SYN-ACCT-01
+SYN-TXN-012,loan_or_repayment_candidate,A fictional configured description marker is present.,manual_review_required,2032-03,outflow,2444.00,SYN-PARTY-05
+SYN-TXN-013,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-03,inflow,2581.25,SYN-PARTY-06
+SYN-TXN-014,operating_receipt_candidate,A recurring synthetic inflow pattern meets the demonstration count.,not_reviewed,2032-03,inflow,818.50,SYN-PARTY-07
+SYN-TXN-015,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-03,outflow,955.75,SYN-PARTY-01
+SYN-TXN-016,operating_receipt_candidate,A recurring synthetic inflow pattern meets the demonstration count.,not_reviewed,2032-04,inflow,1092.00,SYN-PARTY-02
+SYN-TXN-017,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-04,inflow,1229.25,SYN-PARTY-03
+SYN-TXN-018,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-04,outflow,1366.50,SYN-PARTY-04
+SYN-TXN-019,loan_or_repayment_candidate,A fictional configured description marker is present.,manual_review_required,2032-04,inflow,1503.75,SYN-PARTY-05
+SYN-TXN-020,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-04,inflow,1640.00,SYN-PARTY-06
+SYN-TXN-021,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-05,outflow,1777.25,SYN-PARTY-07
+SYN-TXN-022,operating_receipt_candidate,A recurring synthetic inflow pattern meets the demonstration count.,not_reviewed,2032-05,inflow,1914.50,SYN-PARTY-01
+SYN-TXN-023,operating_receipt_candidate,A recurring synthetic inflow pattern meets the demonstration count.,not_reviewed,2032-05,inflow,2051.75,SYN-PARTY-02
+SYN-TXN-024,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-05,outflow,2188.00,SYN-PARTY-03
+SYN-TXN-025,operating_receipt_candidate,A recurring synthetic inflow pattern meets the demonstration count.,not_reviewed,2032-05,inflow,2325.25,SYN-PARTY-04
+SYN-TXN-026,loan_or_repayment_candidate,A fictional configured description marker is present.,manual_review_required,2032-06,inflow,2462.50,SYN-PARTY-05
+SYN-TXN-027,pattern_match_candidate,A structured synthetic reference key is available for comparison.,not_reviewed,2032-06,outflow,2599.75,SYN-PARTY-06
+SYN-TXN-028,operating_receipt_candidate,A recurring synthetic inflow pattern meets the demonstration count.,not_reviewed,2032-06,inflow,836.00,SYN-PARTY-07
+SYN-TXN-029,duplicate_candidate,Configured identity fields repeat across synthetic records.,manual_review_required,2032-01,inflow,1348.00,SYN-PARTY-04
+SYN-TXN-030,duplicate_candidate,Configured identity fields repeat across synthetic records.,manual_review_required,2032-02,inflow,1896.00,SYN-PARTY-01

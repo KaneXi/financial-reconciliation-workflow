@@ -1,0 +1,17 @@
+evidence_id,evidence_date,period,evidence_amount,reference_key,evidence_type,evidence_source,evidence_note
+SYN-EVD-001,2032-01-05,2032-01,937.25,SYN-REF-001,synthetic_support_record,Synthetic Evidence Source 1,Fictional evidence created for deterministic testing
+SYN-EVD-002,2032-01-11,2032-01,1074.50,SYN-REF-002,synthetic_support_record,Synthetic Evidence Source 2,Fictional evidence created for deterministic testing
+SYN-EVD-003,2032-01-17,2032-01,1211.75,SYN-REF-003,synthetic_support_record,Synthetic Evidence Source 3,Fictional evidence created for deterministic testing
+SYN-EVD-004,2032-01-23,2032-01,1355.50,SYN-REF-004,synthetic_support_record,Synthetic Evidence Source 1,Fictional evidence created for deterministic testing
+SYN-EVD-005,2032-01-29,2032-01,1485.25,SYN-REF-005,synthetic_support_record,Synthetic Evidence Source 2,Fictional evidence created for deterministic testing
+SYN-EVD-006,2032-02-04,2032-02,1622.50,SYN-REF-006,synthetic_support_record,Synthetic Evidence Source 3,Fictional evidence created for deterministic testing
+SYN-EVD-007,2032-02-10,2032-02,1759.75,SYN-REF-007,synthetic_support_record,Synthetic Evidence Source 1,Fictional evidence created for deterministic testing
+SYN-EVD-008,2032-02-16,2032-02,1896.00,SYN-REF-008,synthetic_support_record,Synthetic Evidence Source 2,Fictional evidence created for deterministic testing
+SYN-EVD-009,2032-02-22,2032-02,2040.75,SYN-REF-009,synthetic_support_record,Synthetic Evidence Source 3,Fictional evidence created for deterministic testing
+SYN-EVD-010,2032-02-28,2032-02,2450.00,SYN-REF-010,synthetic_support_record,Synthetic Evidence Source 1,Fictional evidence created for deterministic testing
+SYN-EVD-011,2032-02-28,2032-02,2450.00,SYN-REF-011,synthetic_support_record,Synthetic Evidence Source 2,Fictional evidence created for deterministic testing
+SYN-EVD-012,2032-03-11,2032-03,2444.00,SYN-REF-012,synthetic_support_record,Synthetic Evidence Source 3,Fictional evidence created for deterministic testing
+SYN-EVD-013,2032-03-17,2032-03,2581.25,SYN-REF-013,synthetic_support_record,Synthetic Evidence Source 1,Fictional evidence created for deterministic testing
+SYN-EVD-014,2032-03-23,2032-03,826.00,SYN-REF-014,synthetic_support_record,Synthetic Evidence Source 2,Fictional evidence created for deterministic testing
+SYN-EVD-015,2032-03-29,2032-03,955.75,SYN-REF-015,synthetic_support_record,Synthetic Evidence Source 3,Fictional evidence created for deterministic testing
+SYN-EVD-016,2032-02-10,2032-02,1778.75,SYN-REF-007,synthetic_support_record,Synthetic Evidence Source 1,Fictional evidence created for deterministic testing

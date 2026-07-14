@@ -1,0 +1,11 @@
+record_id,review_status,review_label,evidence_status,review_note,reviewer_role
+SYN-TXN-001,review_completed,operating_receipt_candidate,supporting_evidence_found,Synthetic reviewer note for demonstration,Synthetic Reviewer
+SYN-TXN-002,review_completed,loan_or_repayment_candidate,partial_evidence,Synthetic reviewer note for demonstration,Synthetic Reviewer
+SYN-TXN-003,manual_review_required,internal_transfer_candidate,manual_review_required,Synthetic reviewer note for demonstration,Synthetic Reviewer
+SYN-TXN-004,manual_review_required,pattern_match_candidate,conflicting_evidence,Synthetic reviewer note for demonstration,Synthetic Reviewer
+SYN-TXN-005,manual_review_required,unclassified,insufficient_evidence,Synthetic reviewer note for demonstration,Synthetic Reviewer
+SYN-TXN-006,review_completed,operating_receipt_candidate,supporting_evidence_found,Synthetic reviewer note for demonstration,Synthetic Reviewer
+SYN-TXN-007,review_completed,loan_or_repayment_candidate,partial_evidence,Synthetic reviewer note for demonstration,Synthetic Reviewer
+SYN-TXN-008,manual_review_required,internal_transfer_candidate,manual_review_required,Synthetic reviewer note for demonstration,Synthetic Reviewer
+SYN-TXN-009,manual_review_required,pattern_match_candidate,conflicting_evidence,Synthetic reviewer note for demonstration,Synthetic Reviewer
+SYN-TXN-010,manual_review_required,unclassified,insufficient_evidence,Synthetic reviewer note for demonstration,Synthetic Reviewer

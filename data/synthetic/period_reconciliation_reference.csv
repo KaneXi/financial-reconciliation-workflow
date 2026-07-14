@@ -1,0 +1,7 @@
+period,reference_category,reference_count,reference_amount,evidence_status,review_status,source_record_id
+2032-01,synthetic_period_receipts,4,5625.00,unclassified,not_reviewed,SYN-PERIOD-REF-01
+2032-02,synthetic_period_receipts,5,6050.00,unclassified,not_reviewed,SYN-PERIOD-REF-02
+2032-03,synthetic_period_receipts,3,6475.00,unclassified,not_reviewed,SYN-PERIOD-REF-03
+2032-04,synthetic_period_receipts,4,6900.00,unclassified,not_reviewed,SYN-PERIOD-REF-04
+2032-05,synthetic_period_receipts,5,7325.00,unclassified,not_reviewed,SYN-PERIOD-REF-05
+2032-06,synthetic_period_receipts,3,7750.00,unclassified,not_reviewed,SYN-PERIOD-REF-06
