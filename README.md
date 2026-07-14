@@ -1,5 +1,7 @@
 # Financial Reconciliation Workflow
 
+[![CI](https://github.com/KaneXi/financial-reconciliation-workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/KaneXi/financial-reconciliation-workflow/actions/workflows/ci.yml)
+
 This repository is a synthetic public reconstruction inspired by a confidential professional workflow. It demonstrates a privacy-conscious architecture for transaction pattern analysis, bank-to-evidence reconciliation, manual review routing, and report generation without reusing confidential files, values, names, rules, or report text.
 
 ## Problem statement
