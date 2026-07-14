@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "principles": {
+    "language": "English",
+    "identifiers": "synthetic_only",
+    "amounts": "fictional_demonstration_values",
+    "automated_outputs": "neutral_candidates_only"
+  },
+  "datasets": {
+    "bank_transactions": {
+      "filename": "bank_transactions.csv",
+      "columns": {
+        "record_id": "string",
+        "source_file_id": "string",
+        "source_row_id": "string",
+        "source_format": "string",
+        "source_bank": "string",
+        "account_id": "string",
+        "account_name": "string",
+        "transaction_date": "date",
+        "period": "string",
+        "direction": "enum:inflow|outflow|unknown",
+        "transaction_amount": "decimal",
+        "counterparty_id": "string",
+        "counterparty_name": "string",
+        "description": "string",
+        "reference_key": "string"
+      }
+    },
+    "evidence_records": {
+      "filename": "evidence_records.csv",
+      "columns": {
+        "evidence_id": "string",
+        "evidence_date": "date",
+        "period": "string",
+        "evidence_amount": "decimal",
+        "reference_key": "string",
+        "evidence_type": "string",
+        "evidence_source": "string",
+        "evidence_note": "string"
+      }
+    },
+    "period_reconciliation_reference": {
+      "filename": "period_reconciliation_reference.csv",
+      "description": "Manually prepared synthetic reference input for period reconciliation.",
+      "columns": {
+        "period": "string",
+        "reference_category": "string",
+        "reference_count": "integer",
+        "reference_amount": "decimal",
+        "evidence_status": "string",
+        "review_status": "string",
+        "source_record_id": "string"
+      }
+    },
+    "reviewed_transactions": {
+      "filename": "reviewed_transactions.csv",
+      "description": "Independently generated synthetic review input for the supplemental stage.",
+      "columns": {
+        "record_id": "string",
+        "review_status": "string",
+        "review_label": "string",
+        "evidence_status": "string",
+        "review_note": "string",
+        "reviewer_role": "string"
+      }
+    }
+  },
+  "output_datasets": {
+    "normalized_transactions": [
+      "record_id", "account_id", "transaction_date", "period", "direction",
+      "transaction_amount", "counterparty_id", "description", "reference_key"
+    ],
+    "transaction_pattern_results": [
+      "record_id", "pattern_label", "pattern_reason", "review_status"
+    ],
+    "baseline_reconciliation_results": [
+      "record_id", "evidence_id", "evidence_status", "match_reason", "review_status"
+    ],
+    "supplemental_review_results": [
+      "record_id", "baseline_evidence_status", "supplemental_evidence_status",
+      "review_label", "review_status", "appendix_note"
+    ]
+  },
+  "neutral_labels": {
+    "candidate_labels": [
+      "pattern_match_candidate",
+      "duplicate_candidate",
+      "internal_transfer_candidate",
+      "loan_or_repayment_candidate",
+      "operating_receipt_candidate",
+      "unclassified"
+    ],
+    "evidence_states": [
+      "supporting_evidence_found",
+      "partial_evidence",
+      "insufficient_evidence",
+      "conflicting_evidence",
+      "manual_review_required",
+      "unclassified"
+    ],
+    "review_states": [
+      "not_reviewed",
+      "in_review",
+      "manual_review_required",
+      "review_completed",
+      "escalated"
+    ]
+  }
+}
+

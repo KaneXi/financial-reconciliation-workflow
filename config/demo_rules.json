@@ -1,0 +1,35 @@
+{
+  "configuration_version": "1.0.0",
+  "notice": "Every value is an independently invented fictional demonstration parameter and is not a professional standard.",
+  "matching": {
+    "date_window_days": 3,
+    "absolute_amount_tolerance": 1.0,
+    "relative_amount_tolerance": 0.005,
+    "candidate_score_min": 0.75
+  },
+  "deduplication": {
+    "time_window_days": 0,
+    "key_fields": [
+      "account_id",
+      "transaction_date",
+      "direction",
+      "transaction_amount",
+      "counterparty_id"
+    ]
+  },
+  "recurrence": {
+    "minimum_count": 3
+  },
+  "classification": {
+    "synthetic_loan_markers": ["repayment pattern", "temporary funding pattern"]
+  },
+  "evidence": {
+    "period_window_days": 31
+  },
+  "review": {
+    "queue_score_min": 0.6
+  },
+  "report": {
+    "max_detail_rows": 25
+  }
+}

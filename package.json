@@ -1,0 +1,20 @@
+{
+  "name": "financial-reconciliation-workflow-reports",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Excel report builder for synthetic public outputs",
+  "engines": {
+    "node": ">=22 <25",
+    "npm": ">=10"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
+  "scripts": {
+    "build-excel": "node scripts/build_excel_reports.mjs"
+  }
+}
