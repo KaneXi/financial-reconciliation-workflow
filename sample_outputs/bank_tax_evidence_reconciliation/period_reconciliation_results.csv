@@ -1,0 +1,7 @@
+period,observed_count,reference_count,observed_amount,reference_amount,amount_difference,discrepancy_status
+2032-01,5,4,6193.00,5625.00,568.00,manual_review_required
+2032-02,4,5,8001.75,6050.00,1951.75,manual_review_required
+2032-03,2,3,3399.75,6475.00,-3075.25,manual_review_required
+2032-04,4,4,5465.00,6900.00,-1435.00,manual_review_required
+2032-05,3,5,6291.50,7325.00,-1033.50,manual_review_required
+2032-06,2,3,3298.50,7750.00,-4451.50,manual_review_required

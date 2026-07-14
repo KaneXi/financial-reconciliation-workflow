@@ -1,0 +1,31 @@
+record_id,period,direction,transaction_amount,reference_key,evidence_id,evidence_status,match_reason,review_status
+SYN-TXN-001,2032-01,inflow,937.25,SYN-REF-001,SYN-EVD-001,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-002,2032-01,inflow,1074.50,SYN-REF-002,SYN-EVD-002,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-003,2032-01,outflow,1211.75,SYN-REF-003,SYN-EVD-003,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-004,2032-01,inflow,1348.00,SYN-REF-004,SYN-EVD-004,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-005,2032-01,inflow,1485.25,SYN-REF-005,SYN-EVD-005,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-006,2032-02,outflow,1622.50,SYN-REF-006,SYN-EVD-006,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-007,2032-02,inflow,1759.75,SYN-REF-007,SYN-EVD-007|SYN-EVD-016,conflicting_evidence,Multiple synthetic evidence records compete for the same reference key.,manual_review_required
+SYN-TXN-008,2032-02,inflow,1896.00,SYN-REF-008,SYN-EVD-008,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-009,2032-02,outflow,2033.25,SYN-REF-009,SYN-EVD-009,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-010,2032-02,outflow,2450.00,SYN-REF-010,SYN-EVD-010,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-011,2032-02,inflow,2450.00,SYN-REF-011,SYN-EVD-011,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-012,2032-03,outflow,2444.00,SYN-REF-012,SYN-EVD-012,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-013,2032-03,inflow,2581.25,SYN-REF-013,SYN-EVD-013,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-014,2032-03,inflow,818.50,SYN-REF-014,SYN-EVD-014,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-015,2032-03,outflow,955.75,SYN-REF-015,SYN-EVD-015,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
+SYN-TXN-016,2032-04,inflow,1092.00,SYN-REF-016,,insufficient_evidence,No synthetic evidence record shares the structured reference key.,manual_review_required
+SYN-TXN-017,2032-04,inflow,1229.25,SYN-REF-017,,insufficient_evidence,No synthetic evidence record shares the structured reference key.,manual_review_required
+SYN-TXN-018,2032-04,outflow,1366.50,SYN-REF-018,,insufficient_evidence,No synthetic evidence record shares the structured reference key.,manual_review_required
+SYN-TXN-019,2032-04,inflow,1503.75,SYN-REF-001,SYN-EVD-001,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-020,2032-04,inflow,1640.00,SYN-REF-002,SYN-EVD-002,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-021,2032-05,outflow,1777.25,SYN-REF-003,SYN-EVD-003,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-022,2032-05,inflow,1914.50,SYN-REF-004,SYN-EVD-004,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-023,2032-05,inflow,2051.75,SYN-REF-005,SYN-EVD-005,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-024,2032-05,outflow,2188.00,SYN-REF-006,SYN-EVD-006,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-025,2032-05,inflow,2325.25,SYN-REF-007,SYN-EVD-007|SYN-EVD-016,conflicting_evidence,Multiple synthetic evidence records compete for the same reference key.,manual_review_required
+SYN-TXN-026,2032-06,inflow,2462.50,SYN-REF-008,SYN-EVD-008,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-027,2032-06,outflow,2599.75,SYN-REF-009,SYN-EVD-009,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-028,2032-06,inflow,836.00,SYN-REF-010,SYN-EVD-010,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-029,2032-01,inflow,1348.00,SYN-REF-004,SYN-EVD-004,partial_evidence,"Reference aligns, but one or more configured comparison fields differ.",manual_review_required
+SYN-TXN-030,2032-02,inflow,1896.00,SYN-REF-008,SYN-EVD-008,supporting_evidence_found,"Reference, amount tolerance, and date window align.",not_reviewed
