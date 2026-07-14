@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install Python dependencies
+        run: python -m pip install -e ".[dev]"
+
+      - name: Install Node.js dependencies
+        run: npm ci
+
+      - name: Run tests
+        run: pytest -v
+
+      - name: Generate synthetic demonstration data
+        run: python -m src.cli generate-demo-data
+
+      - name: Run Transaction Pattern Analysis
+        run: python -m src.cli run --workflow transaction-pattern-analysis
+
+      - name: Run Bank-Tax Evidence Reconciliation
+        run: python -m src.cli run --workflow bank-tax-evidence-reconciliation
+
+      - name: Run privacy scanner
+        run: python -m src.cli privacy-scan
+
+      - name: Run English-only scanner
+        run: python -m src.cli english-scan
+
+      - name: Validate synthetic data and reports
+        run: python scripts/validate_outputs.py
+
+      - name: Rebuild publication inventory
+        run: python scripts/create_publication_inventory.py
+
+      - name: Run publication audit
+        run: python scripts/audit_publication.py
