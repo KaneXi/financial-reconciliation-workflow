@@ -1,0 +1,12 @@
+{
+  "configuration_version": "1.0.0",
+  "allowed_synthetic_prefixes": ["SYN-", "Synthetic "],
+  "blocked_filename_suffixes": [".log", ".tmp", ".temp", ".bak"],
+  "blocked_directory_names": [".git", ".venv", "__pycache__", ".pytest_cache", ".mypy_cache", ".ruff_cache", "financial_reconciliation_workflow.egg-info", "node_modules"],
+  "blocked_exact_filenames": [".DS_Store"],
+  "sensitive_field_names": [
+    "account_name",
+    "counterparty_name",
+    "evidence_source"
+  ]
+}

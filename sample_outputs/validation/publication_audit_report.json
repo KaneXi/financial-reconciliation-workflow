@@ -1,0 +1,20 @@
+{
+  "duplicate_group_count": 0,
+  "file_count": 69,
+  "files_by_suffix": {
+    ".csv": 11,
+    ".html": 2,
+    ".json": 10,
+    ".md": 11,
+    ".mjs": 1,
+    ".py": 27,
+    ".toml": 1,
+    ".txt": 1,
+    ".xlsx": 2,
+    ".yml": 1,
+    "no_extension": 2
+  },
+  "issue_count": 0,
+  "issues": [],
+  "status": "pass"
+}

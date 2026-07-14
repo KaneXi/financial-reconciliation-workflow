@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "excel_workbooks": "pass",
+    "html_reports": "pass",
+    "synthetic_data": "pass"
+  },
+  "issue_count": 0,
+  "issues": [],
+  "status": "pass"
+}
